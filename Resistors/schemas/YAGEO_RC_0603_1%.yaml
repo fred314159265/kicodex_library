@@ -1,0 +1,47 @@
+based_on: null
+exclude_from_bom: false
+exclude_from_board: false
+exclude_from_sim: false
+fields:
+  value:
+    display_name: Value
+    required: true
+    visible: true
+    description: null
+    type: null
+  description:
+    display_name: Description
+    required: true
+    visible: false
+    description: null
+    type: null
+  footprint:
+    display_name: Footprint
+    required: true
+    visible: false
+    description: null
+    type: kicad_footprint
+  symbol:
+    display_name: Symbol
+    required: true
+    visible: false
+    description: null
+    type: kicad_symbol
+  datasheet:
+    display_name: Datasheet
+    required: false
+    visible: false
+    description: null
+    type: url
+  Manufacturer:
+    display_name: Manufacturer
+    required: true
+    visible: false
+    description: null
+    type: null
+  MPN:
+    display_name: MPN
+    required: true
+    visible: false
+    description: Manufacturer Part Number
+    type: null

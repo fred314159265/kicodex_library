@@ -1,0 +1,7 @@
+name: Resistors
+description: 'KiCodex library: Resistors'
+templates_path: schemas
+part_tables:
+- file: YAGEO_RC_0603_1%.csv
+  template: YAGEO_RC_0603_1%
+  name: YAGEO_RC_0603_1%
